@@ -1,0 +1,4 @@
+# Sostituire con il proprio dominio; configurare DNS e porte 80/443.
+menu.example.com {
+ reverse_proxy 127.0.0.1:8080
+}
